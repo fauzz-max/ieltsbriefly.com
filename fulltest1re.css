@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+}
+.header {
+  display: flex;
+  align-items: flex-start;
+  padding: 0;
+  margin: 0;
+}
+.ielts {
+  width: 150px;
+  margin-left: 1%;
+  margin-top: 10px ;
+}
+.logo {
+  margin-top: 7px;
+  width: 80px;
+  margin-left: 5px;
+  margin-bottom: 20px;
+}
+.set {
+  width: 30px;
+  margin-left: auto;
+  margin-right: 1%;
+  margin-top: 15px;
+}
+.set:hover {
+  opacity: 0.6;
+}
+.set:active {
+ opacity: 0.4;
+}
+.shape {
+  background-color: rgb(13, 114, 208);
+  height: 70px;
+  margin-bottom: 40px;
+}
+.qwe {
+  width: 100%;
+}
+
+
+.question-box{
+      background: white;
+      padding: 20px;
+    }
+
+    .option{
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px;
+      margin-top: 10px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.2s;
+      width: 500px;
+    }
+
+    .option:hover{
+      background: #f0f4ff;
+      border-color: #4a7dff;
+    }
+    .correct{
+  background: #d4ffd4;
+  border: 2px solid green;
+}
+
+.wrong{
+  background: #ffd6d6;
+  border: 2px solid red;
+}
+
+.check-btn{
+  margin: 30px;
+  padding: 14px 24px;
+  border: none;
+  border-radius: 10px;
+  background: rgb(13, 114, 208);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+.check-btn:hover {
+  opacity: 0.7;
+}
+.check-btn:active {
+  opacity: 0.5;
+}
+.result-box{
+
+  margin: 40px;
+  padding: 25px;
+  background: #f0f4ff;
+  border-radius: 16px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+
+}

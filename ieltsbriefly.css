@@ -1,0 +1,112 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+}
+.header {
+  display: flex;
+  align-items: flex-start;
+  padding: 0;
+  margin: 0;
+}
+.ielts {
+  width: 150px;
+  margin-left: 1%;
+  margin-top: 10px ;
+}
+.logo {
+  margin-top: 7px;
+  width: 80px;
+  margin-left: 5px;
+  margin-bottom: 20px;
+}
+.set {
+  width: 30px;
+  margin-left: auto;
+  margin-right: 1%;
+  margin-top: 15px;
+}
+.set:hover {
+  opacity: 0.6;
+}
+.set:active {
+ opacity: 0.4;
+}
+.shape {
+  background-color: rgb(13, 114, 208);
+  height: 70px;
+  margin-bottom: 50px;
+}
+.columns {
+  display: flex;
+  gap: 100px;
+  justify-content: center;
+}
+.box {
+            height: 250px;
+            width: 30%;
+            background: white;
+            border: 3px solid #000000;
+            
+
+            border-radius: 18px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+}
+.re:hover {
+  opacity: 0.6;
+  color: inherit;
+}
+.re:active {
+ opacity: 0.4;
+}
+.cam:hover {
+  opacity: 0.6;
+}
+.cam:active {
+ opacity: 0.4;
+}
+.copy {
+  text-align: center;
+  padding: 20px;
+  font-size: 20px;
+  background-color: #000000;
+  color: #ffffff;
+  margin-top: 80px;
+}
+.channel {
+  margin-top: 100px;
+  cursor: pointer;
+}
+.channel:hover {
+  opacity: 0.6;
+}
+.channel:active {
+ opacity: 0.4;
+}
+.why {
+  font-size: 20px;
+  text-align: center;
+  margin-top: 10px;
+  font-family: verdana;
+  margin-top: 50px;
+}
